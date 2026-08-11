@@ -273,8 +273,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
     debug.sf.enable_transaction_tracing=false
 endif
 
+ifeq ($(LINEAGE_BUILD),true)
 # Audio files
 $(call inherit-product, vendor/lineage/audio/audio.mk)
+endif
 
 # SetupWizard
 PRODUCT_PRODUCT_PROPERTIES += \
